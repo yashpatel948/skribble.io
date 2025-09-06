@@ -20,9 +20,7 @@ This repository contains a Flutter-based mobile application that serves as a mob
 - **Flutter:** The app is built using Flutter for a beautiful and responsive user interface.
 - **Socket.IO:** Handles real-time, bidirectional communication between clients and server.
 - **Node.js:** Backend server to manage game logic and user interactions.
-- **Express.js:** Web framework for Node.js to build RESTful APIs.
 - **MongoDB:** Database to store user information, game data, and leaderboards.
-- **Firebase:** Used for authentication and cloud messaging.
 
 ## 📸 Screenshots
 <img src='https://github.com/manansanghani69/skribble.io/assets/148349790/c1cfafe9-03c7-4e06-84e8-006f3a86ab8d' height=500>
